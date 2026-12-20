@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "node initiate && vite --port=3000",
-    "build": "node initiate && vite build && node prerender.mjs",
+    "dev": "node initiate && node initiate && vite --port=3000",
+    "build": "node initiate && node initiate && vite build && node prerender.mjs",
     "preview": "vite preview",
     "lint": "tsc --noEmit"
   },

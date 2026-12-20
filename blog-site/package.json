@@ -6,9 +6,9 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "node initiate && astro dev",
+    "dev": "node initiate && node initiate && astro dev",
     "generate:og": "node scripts/generate-og-images.mjs",
-    "build": "node initiate && npm run generate:og && astro build",
+    "build": "node initiate && node initiate && npm run generate:og && astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
